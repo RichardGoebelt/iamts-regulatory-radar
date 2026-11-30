@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sources": {
     "eu-grow-publications": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": [
         {
           "id": "31369438e688a4e17b7c",
@@ -1027,11 +1027,11 @@
       ]
     },
     "china-miit": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": []
     },
     "china-samr": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": [
         {
           "id": "790a1fc752a603fe4366",
@@ -1088,9 +1088,9 @@
           "contentHash": "bc6ae8d88bf6c42ce412",
           "historicalBaseline": false,
           "tc": 2,
-          "urgency": 2,
+          "urgency": 1,
           "impact": 2,
-          "total": 6,
+          "total": 5,
           "priority": "High"
         },
         {
@@ -1356,7 +1356,7 @@
       ]
     },
     "eu-eurlex-oj": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": [
         {
           "id": "ba10f550a1f1a135989b",
@@ -1381,8 +1381,28 @@
       ]
     },
     "usa-nhtsa": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": [
+        {
+          "id": "2255da9b8ef2b3f7762d",
+          "region": "USA",
+          "sourceId": "usa-nhtsa",
+          "sourceName": "NHTSA – Regulatory Actions (Federal Register)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/11/27/2026-24140/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles",
+          "title": "Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehicles",
+          "date": "2026-11-27",
+          "status": "Draft",
+          "summary": "NHTSA proposes to modify Federal Motor Vehicle Safety Standard No. 127; Automatic emergency braking systems for light vehicles. NHTSA proposes to delay the compliance date by two years so that manufacturers have more time to comply with the standard. NHTSA also proposes test procedures for testing the malfunction telltale and to clarify the test speed tolerance. The agency seeks comment on other potential modifications to the standard.",
+          "relevance": "May require adapted validation, simulation, scenario-based or physical test methods.",
+          "questions": "Could IAMTS develop a common testing or validation approach? Does this create a need for cross-regional harmonization?",
+          "contentHash": "8e469a278911871262cd",
+          "historicalBaseline": false,
+          "tc": 2,
+          "urgency": 2,
+          "impact": 2,
+          "total": 6,
+          "priority": "High"
+        },
         {
           "id": "1cb1815fb82247e98d66",
           "region": "USA",
@@ -1422,20 +1442,25 @@
           "impact": 2,
           "total": 6,
           "priority": "High"
-        },
+        }
+      ]
+    },
+    "usa-usdot": {
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
+      "entries": [
         {
-          "id": "80ae7c9539995f4b1f6e",
+          "id": "4c7c2f69d13efac482f0",
           "region": "USA",
-          "sourceId": "usa-nhtsa",
-          "sourceName": "NHTSA – Regulatory Actions (Federal Register)",
-          "sourceUrl": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
-          "title": "Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 108 To Accommodate ADS-Equipped Vehicles",
-          "date": "2026-10-26",
+          "sourceId": "usa-usdot",
+          "sourceName": "U.S. DOT – Regulatory Actions (Federal Register)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/11/27/2026-24140/federal-motor-vehicle-safety-standards-automatic-emergency-braking-systems-for-light-vehicles",
+          "title": "Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehicles",
+          "date": "2026-11-27",
           "status": "Draft",
-          "summary": "NHTSA is proposing to amend Federal Motor Vehicle Safety Standard (FMVSS) No. 108, \"Lamps, reflective devices, and associated equipment.\" The proposed updates to the standard are intended to remove unnecessary requirements and to provide design flexibility without impact on vehicle safety. The first two proposed changes would amend the test voltage specification for integral beam type headlamps and remove requirements that apply to vertical headlamp arrangements. Further proposed changes address vehicles equipped with Automated Driving Systems (ADS) that do not have manually operated driving controls. Those modifications would limit the application of certain requirements for manually operated turn signal, hazard warning signal, and beam switching controls to vehicles with manually operated driving controls. The changes are intended to address regulatory burdens and costs associated wit…",
-          "relevance": "May influence automated-driving or driver-assistance test procedures; May require evidence and assessment methods for AI-based vehicle functions.",
+          "summary": "NHTSA proposes to modify Federal Motor Vehicle Safety Standard No. 127; Automatic emergency braking systems for light vehicles. NHTSA proposes to delay the compliance date by two years so that manufacturers have more time to comply with the standard. NHTSA also proposes test procedures for testing the malfunction telltale and to clarify the test speed tolerance. The agency seeks comment on other potential modifications to the standard.",
+          "relevance": "May require adapted validation, simulation, scenario-based or physical test methods.",
           "questions": "Could IAMTS develop a common testing or validation approach? Does this create a need for cross-regional harmonization?",
-          "contentHash": "0fcbdf6f3986ba7e1522",
+          "contentHash": "8e469a278911871262cd",
           "historicalBaseline": false,
           "tc": 2,
           "urgency": 2,
@@ -1443,31 +1468,6 @@
           "total": 6,
           "priority": "High"
         },
-        {
-          "id": "f8c9a367123404769f04",
-          "region": "USA",
-          "sourceId": "usa-nhtsa",
-          "sourceName": "NHTSA – Regulatory Actions (Federal Register)",
-          "sourceUrl": "https://www.federalregister.gov/documents/2026/10/29/2026-22067/nhtsa-workshop-on-aftermarket-modifications-and-adas-performance",
-          "title": "NHTSA Workshop on Aftermarket Modifications and ADAS Performance",
-          "date": "2026-10-29",
-          "status": "In progress",
-          "summary": "The National Highway Traffic Safety Administration (NHTSA) will hold a Workshop on December 10, 2026 to use its convening authority to discuss advanced driver assistance system (ADAS) performance, as it pertains to the effects of aftermarket modifications. The event will not be live streamed; however, it will be recorded and made available on the NHTSA website after the event.",
-          "relevance": "May influence automated-driving or driver-assistance test procedures; May require evidence and assessment methods for AI-based vehicle functions.",
-          "questions": "Could IAMTS develop a common testing or validation approach? Does this create a need for cross-regional harmonization?",
-          "contentHash": "90988b276f3f250cedbb",
-          "historicalBaseline": false,
-          "tc": 2,
-          "urgency": 2,
-          "impact": 1,
-          "total": 5,
-          "priority": "High"
-        }
-      ]
-    },
-    "usa-usdot": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
-      "entries": [
         {
           "id": "7c5f7b74a561f66f5f9b",
           "region": "USA",
@@ -1507,31 +1507,11 @@
           "impact": 2,
           "total": 6,
           "priority": "High"
-        },
-        {
-          "id": "d06733a1e80ff6a918c1",
-          "region": "USA",
-          "sourceId": "usa-usdot",
-          "sourceName": "U.S. DOT – Regulatory Actions (Federal Register)",
-          "sourceUrl": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
-          "title": "Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 108 To Accommodate ADS-Equipped Vehicles",
-          "date": "2026-10-26",
-          "status": "Draft",
-          "summary": "NHTSA is proposing to amend Federal Motor Vehicle Safety Standard (FMVSS) No. 108, \"Lamps, reflective devices, and associated equipment.\" The proposed updates to the standard are intended to remove unnecessary requirements and to provide design flexibility without impact on vehicle safety. The first two proposed changes would amend the test voltage specification for integral beam type headlamps and remove requirements that apply to vertical headlamp arrangements. Further proposed changes address vehicles equipped with Automated Driving Systems (ADS) that do not have manually operated driving controls. Those modifications would limit the application of certain requirements for manually operated turn signal, hazard warning signal, and beam switching controls to vehicles with manually operated driving controls. The changes are intended to address regulatory burdens and costs associated wit…",
-          "relevance": "May influence automated-driving or driver-assistance test procedures; May require evidence and assessment methods for AI-based vehicle functions.",
-          "questions": "Could IAMTS develop a common testing or validation approach? Does this create a need for cross-regional harmonization?",
-          "contentHash": "0fcbdf6f3986ba7e1522",
-          "historicalBaseline": false,
-          "tc": 2,
-          "urgency": 2,
-          "impact": 2,
-          "total": 6,
-          "priority": "High"
         }
       ]
     },
     "unece-grva": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": [
         {
           "id": "8883b5aacd3c759823a6",
@@ -2296,7 +2276,7 @@
       ]
     },
     "unece-wp29": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": [
         {
           "id": "7220e2eddd6a6a0a7fea",
@@ -5681,11 +5661,11 @@
       ]
     },
     "eu-oeil": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": []
     },
     "eu-dg-move": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": [
         {
           "id": "1ef7c2391f6196f3f2a1",
@@ -6350,7 +6330,7 @@
       ]
     },
     "eu-dg-connect": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": [
         {
           "id": "6fd8072cfe336f24b0e2",
@@ -6385,106 +6365,6 @@
           "relevance": "May create data-access, data-recording or vehicle-connectivity test requirements; May influence automated-driving or driver-assistance test procedures.",
           "questions": "Could IAMTS develop a common testing or validation approach? Are new competencies, tools or testing infrastructure required?",
           "contentHash": "cbd1dd22ca4d616d64b4",
-          "historicalBaseline": false,
-          "tc": 2,
-          "urgency": 1,
-          "impact": 1,
-          "total": 4,
-          "priority": "Medium"
-        },
-        {
-          "id": "e6053348f7ac505feb90",
-          "region": "EU",
-          "sourceId": "eu-dg-connect",
-          "sourceName": "European Commission DG CONNECT – Digital & Connected Mobility",
-          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/technologies-digitalisation-transport",
-          "title": "Connected and Automated Mobility (CAM) To enable the adoption of automated vehicles, the European Commission will implement a legal framework for their approval",
-          "date": "2024-08-01",
-          "status": "Status unclear",
-          "summary": "Official European Commission DG CONNECT – Digital & Connected Mobility page content matching the monitoring scope.",
-          "relevance": "May affect homologation, certification or conformity assessment; May create data-access, data-recording or vehicle-connectivity test requirements.",
-          "questions": "Could IAMTS develop a common testing or validation approach? Does this create a new certification or homologation service opportunity?",
-          "contentHash": "46c798b89cb8ddf7dc26",
-          "historicalBaseline": false,
-          "tc": 2,
-          "urgency": 0,
-          "impact": 2,
-          "total": 4,
-          "priority": "Medium"
-        },
-        {
-          "id": "a180f784331a1b156b54",
-          "region": "EU",
-          "sourceId": "eu-dg-connect",
-          "sourceName": "European Commission DG CONNECT – Digital & Connected Mobility",
-          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/ict-supply-chain-security-eu-adopts-toolbox-mitigate-risks",
-          "title": "has adopted the EU ICT Supply Chain Security Toolbox, developed by Member States with the support of the Commission and the EU Agency for Cybersecurity (ENISA) as well as two risk assessments pertaining to connected and automated vehicles and detection equipment, respectively",
-          "date": "2026-02-13",
-          "status": "Status unclear",
-          "summary": "Official European Commission DG CONNECT – Digital & Connected Mobility page content matching the monitoring scope.",
-          "relevance": "May affect cybersecurity and software-update assessment; May create data-access, data-recording or vehicle-connectivity test requirements.",
-          "questions": "Could IAMTS develop a common testing or validation approach? Are new competencies, tools or testing infrastructure required?",
-          "contentHash": "08af4134e9cbe82c925c",
-          "historicalBaseline": false,
-          "tc": 2,
-          "urgency": 1,
-          "impact": 2,
-          "total": 5,
-          "priority": "High"
-        },
-        {
-          "id": "25952d6c1abc6d15ca39",
-          "region": "EU",
-          "sourceId": "eu-dg-connect",
-          "sourceName": "European Commission DG CONNECT – Digital & Connected Mobility",
-          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/events/first-international-ecava-forum",
-          "title": "first international forum for the European Connected and Autonomous Vehicle Alliance (ECAVA)",
-          "date": "",
-          "status": "Status unclear",
-          "summary": "Official European Commission DG CONNECT – Digital & Connected Mobility item matching the configured connected and automated driving regulatory scope.",
-          "relevance": "May create data-access, data-recording or vehicle-connectivity test requirements; May influence automated-driving or driver-assistance test procedures.",
-          "questions": "Could IAMTS develop a common testing or validation approach? Are new competencies, tools or testing infrastructure required?",
-          "contentHash": "ae67745da163e485ddcb",
-          "historicalBaseline": false,
-          "tc": 2,
-          "urgency": 0,
-          "impact": 2,
-          "total": 4,
-          "priority": "Medium"
-        },
-        {
-          "id": "95d3633451fbbfecaaa1",
-          "region": "EU",
-          "sourceId": "eu-dg-connect",
-          "sourceName": "European Commission DG CONNECT – Digital & Connected Mobility",
-          "sourceUrl": "https://transport.ec.europa.eu/document/download/e6e549b2-916d-4d12-9290-23e76528c49d_en?filename=Joint_Decaration_of_Intent_EU_cross-border_testbed_for_the_deployment_of_automated_vehicles.pdf",
-          "title": "Joint declaration of intent concerning the creation of a cross-border testbed for the deployment of automated vehicles",
-          "date": "",
-          "status": "Status unclear",
-          "summary": "Official European Commission DG CONNECT – Digital & Connected Mobility item matching the configured connected and automated driving regulatory scope.",
-          "relevance": "May create data-access, data-recording or vehicle-connectivity test requirements; May influence automated-driving or driver-assistance test procedures.",
-          "questions": "Could IAMTS develop a common testing or validation approach? Are new competencies, tools or testing infrastructure required?",
-          "contentHash": "e78a0956e1b44668e617",
-          "historicalBaseline": false,
-          "tc": 2,
-          "urgency": 0,
-          "impact": 2,
-          "total": 4,
-          "priority": "Medium"
-        },
-        {
-          "id": "0fd78a118a479acc50a9",
-          "region": "EU",
-          "sourceId": "eu-dg-connect",
-          "sourceName": "European Commission DG CONNECT – Digital & Connected Mobility",
-          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/autonomous-drive-ambition-cities-adacities-initiative-bring-autonomous-driving-technology-cities",
-          "title": "ADACities builds on the Joint declaration of intent concerning the creation of a cross-border testbed for the deployment of automated vehicles",
-          "date": "2026-06-23",
-          "status": "Status unclear",
-          "summary": "Official European Commission DG CONNECT – Digital & Connected Mobility page content matching the monitoring scope.",
-          "relevance": "May create data-access, data-recording or vehicle-connectivity test requirements; May influence automated-driving or driver-assistance test procedures.",
-          "questions": "Could IAMTS develop a common testing or validation approach? Are new competencies, tools or testing infrastructure required?",
-          "contentHash": "61c511ef2cf0f1d01705",
           "historicalBaseline": false,
           "tc": 2,
           "urgency": 1,
@@ -6620,13 +6500,13 @@
       ]
     },
     "unece-media-documents": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": []
     },
     "unece-iwg-ai": {
-      "lastSuccessfulCheck": "2026-11-23T19:16:37Z",
+      "lastSuccessfulCheck": "2026-11-30T20:17:44Z",
       "entries": []
     }
   },
-  "lastRun": "2026-11-23T19:16:37Z"
+  "lastRun": "2026-11-30T20:17:44Z"
 }
